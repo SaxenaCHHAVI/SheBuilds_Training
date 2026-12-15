@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        const emp=[
+                {
+                "id":103,
+                "name":"ram",
+                "dob":"10 jan 2000"
+                },
+                {
+                "id":102,
+                "name":"sam",
+                "dob":"20 jan 2000"
+
+                },
+                {
+                "id":101,
+                "name":"Dam kumar",
+                "dob":"22 jan 2000"
+
+                }
+            ]
+
+        
+        
+document.write(JSON.stringify(emp))
+emp.sort((a,b)=>a.name.localeCompare(b.name))
+document.write("<br>"+JSON.stringify(emp))
+
+var em=emp.filter(a=>a.name.endsWith("kumar"))
+document.write("<br>"+JSON.stringify(em))
+        
+    </script>
+</body>
+</html>

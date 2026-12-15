@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function hello(){
+            var promise=new Promise((resolve,reject)=>{
+                setTimeout(()=>
+            resolve({
+                "id":101,
+                "name":"Chhavi",
+                "salary":20000
+            }),3000)
+            })
+            return promise
+        }
+        async function welcome() {
+            console.log("welcome start")
+            var res=await hello();
+            console.log(res)
+            console.log("welcome end")
+            
+        }
+        welcome()
+    </script>
+</body>
+</html>

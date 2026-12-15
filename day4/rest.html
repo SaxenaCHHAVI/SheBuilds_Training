@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>REST OPERATOR</h2>
+    <script>
+        function add(a,b){
+            return a+b;
+        }
+        document.write(add(1,2))
+        document.write('<br>'+add(3,4,5)) //discard 3rd element
+        var sum=0;
+        function addition(a,...b){ //takes all elements
+            for (s of b){
+                sum=sum+s;
+            }
+            return sum;
+        }
+        document.write('<br>'+addition(2,3,4))
+        document.write('<br>'+addition(2,3,4,5))
+        document.write('<br>'+addition(2,3,4,6,5,7))
+    </script>
+</body>
+</html>

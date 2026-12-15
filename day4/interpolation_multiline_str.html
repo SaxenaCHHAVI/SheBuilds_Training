@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var name="ram kumar"
+        var id=878778;
+        var salary=200000.656565
+        console.log("id is"+id+"\nname is"+name+"\nsalary is"+salary)
+        document.write("id is"+id+"<br>name is"+name+"<br>salary is"+salary)
+        document.write("id is"+id+"<br>name is"+name+"<br>salary is"+salary.toFixed(2))
+        document.write("<p>using interpolation with quote operator<p>")
+        document.write(`<br>id is ${id}<br>name is ${name}<br>salary is ${salary.toFixed(2)}`)
+//multiline str support
+        var myc_prog=`
+        #include&lt;stdio.h&gt<br>
+            void main()<br>{<br>
+            int p=100;<br>
+            float rate=0.05f;<br>
+            int time=3;<br>
+            float interest=p*rate*time;<br>
+            printf("\namount is %d",p);<br>
+            printf("\nrate is %f",rate);<br>
+            printf("\ntime is %d",time);<br>
+            printf("\ninterest is %f",interest);<br>
+            }`
+            document.write("<p>"+myc_prog)
+    </script>
+</body>
+</html>

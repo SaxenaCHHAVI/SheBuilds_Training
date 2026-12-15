@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const book={
+            "isbn":88776655,
+            "bname":"abc",
+            "cost":220,
+            display(){
+                alert("book is"+JSON.stringify(book))
+            }}
+        const emp=[
+                {
+                "id":101,
+                "name":"ram",
+                "dob":"10 jan 2000"
+                },
+                {
+                "id":102,
+                "name":"sam",
+                "dob":"20 jan 2000"
+
+                }
+            ]
+
+        
+        document.write("book info<p>")
+        document.write("<br>book in json format <br>"+JSON.stringify(book)+"<br>")
+        document.write("<p><br>isbn"+book.isbn)
+        document.write("<br>isbn"+book.bname)
+        book.display()
+        document.write("all employees"+JSON.stringify(emp))
+        document.write("<table>")
+            for (const em of emp){
+                document.write("<tr>")
+                document.write("<td>"+em.id+"</td>")
+                document.write("<td>"+em.name+"</td>")
+                document.write("<td>"+em.dob+"</td>")
+                document.write("</tr>")
+            }
+            document.write("</table>")
+    </script>
+</body>
+</html>

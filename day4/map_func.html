@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const arr=[2,4,3,6,5]
+        console.log(arr)
+        arr2=arr.map(function(a){
+            return a*a
+        })
+        console.log(arr2)
+
+        arr3=arr.map((a)=>a*a)
+        console.log(arr3)
+        //sorting
+
+        arr.sort(function(a,b){
+            return a-b
+        })
+        console.log("sorted in assending"+arr)
+        arr.sort((a,b)=>b-a)
+        console.log('sorted in descending'+arr)
+    </script>
+    
+</body>
+</html>

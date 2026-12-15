@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+         n1=Number(prompt("enter first number"))
+         n2=Number(prompt("enter second number"))
+        op=prompt("enter operator")
+
+        switch(op){
+            case "+":add(n1,n2)
+              break
+            case "-":sub(n1-n2)
+              break
+            case "*":mul(n1,n2)
+              break
+            case "/":div(n1,n2)
+              break
+            default:
+                add(n1,n2)
+                break
+        }
+        function add(n1,n2){
+            document.write(n1+n2)
+        }
+        function sub(n1,n2){
+            document.write(n1-n2)
+        }
+        function mul(n1,n2){
+            document.write(n1*n2)
+        }
+        function div(n1,n2){
+            document.write(n1/n2)
+        }
+    </script>
+</body>
+</html>
